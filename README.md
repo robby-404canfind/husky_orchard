@@ -2,6 +2,8 @@
 
 Drive a Clearpath Husky A200 between the tree rows, build a 3D map from the HDL-32E and locate the robot in that map. Tested with Ubuntu 26.04, ROS 2 Lyrical and Gazebo Jetty.
 
+![The Husky in Gazebo beside its 3D orchard map in RViz.](images/orchard.png)
+
 ## Install
 
 Open a terminal with Ctrl+Alt+T. With ROS 2 Lyrical installed, run:
