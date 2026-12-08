@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(husky_orchard)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY config launch licenses tools urdf worlds DESTINATION share/${PROJECT_NAME})
+install(FILES README.md ATTRIBUTION.md LICENSE DESTINATION share/${PROJECT_NAME})
+ament_package()
